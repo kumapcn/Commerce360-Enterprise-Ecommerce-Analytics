@@ -15,8 +15,8 @@ supporting the Commerce360 enterprise BI portfolio project.
 | C360-BRD-001 | Business Requirement Document | 1.0 | Approved - Simulated |
 | C360-FRD-001 | Functional Requirement Document | 1.1 | Approved - Simulated |
 | C360-TRD-001 | Technical Requirement Document | 1.1 | Approved - Simulated |
-| C360-RTM-001 | Requirements Traceability Matrix | 1.0 | Pending review |
-| C360-KPI-001 | KPI Business Glossary | 1.0 | Planned |
+| C360-RTM-001 | Requirements Traceability Matrix | 1.0 | Approved - Simulated |
+| C360-KPI-001 | KPI Business Glossary | 1.0 | Pending review |
 
 ## 1. Business Requirement Document
 
@@ -50,9 +50,6 @@ Provides end-to-end traceability between business,
 functional and technical requirements, Tableau
 implementation, independent SQL validation and UAT.
 
-The Excel workbook includes:
-
-- Document control and approval register
 - Twelve mapped business requirements
 - Implementation status tracking
 - SQL validation status tracking
@@ -61,7 +58,31 @@ The Excel workbook includes:
 - Dynamic requirement closure calculations
 - Release acceptance gates
 
-[Download Requirements Traceability Matrix](Commerce360_RTM_v1.0.xlsx)
+[Download RTM - Excel](Commerce360_RTM_v1.0.xlsx)
+
+## 5. KPI Business Glossary
+
+Establishes a consistent business definition for
+all executive KPIs and supporting metrics.
+
+### Coverage
+
+- Business definitions and purpose
+- Metric ownership
+- Calculation formulas
+- Source tables and fields
+- Data granularity and aggregation
+- Transaction eligibility and exclusions
+- Dynamic reporting period comparisons
+- Growth percentage and percentage-point changes
+- NULL and zero-denominator handling
+- KPI formatting standards
+- Independent SQL validation criteria
+
+### Documents
+
+- [KPI Business Glossary - PDF](Commerce360_KPI_Glossary_v1.0.pdf)
+- [KPI Business Glossary - Word](Commerce360_KPI_Glossary_v1.0.docx)
 
 ## Approval Register
 
@@ -70,7 +91,8 @@ The Excel workbook includes:
 | BRD v1.0 | Pradeep Kumar - Project Owner | Approved - Simulated |
 | FRD v1.1 | Pradeep Kumar - Project Owner | Approved - Simulated |
 | TRD v1.1 | Pradeep Kumar - Project Owner | Approved - Simulated |
-| RTM v1.0 | Pradeep Kumar - Project Owner | Pending review |
+| RTM v1.0 | Pradeep Kumar - Project Owner | Approved - Simulated |
+| KPI Glossary v1.0 | Pradeep Kumar - Project Owner | Pending review |
 
 ## Document Governance
 
