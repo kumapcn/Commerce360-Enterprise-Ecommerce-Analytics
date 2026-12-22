@@ -13,16 +13,15 @@ enterprise BI portfolio project.
 | Document ID | Document | Version | Status |
 |---|---|---|---|
 | C360-BRD-001 | Business Requirement Document | 1.0 | Approved - Simulated |
-| C360-FRD-001 | Functional Requirement Document | 1.1 | Pending simulated approval |
-| C360-TRD-001 | Technical Requirement Document | 1.0 | Pending review |
+| C360-FRD-001 | Functional Requirement Document | 1.1 | Approved - Simulated |
+| C360-TRD-001 | Technical Requirement Document | 1.1 | Pending simulated approval |
 | C360-RTM-001 | Requirements Traceability Matrix | 1.0 | Planned |
 | C360-KPI-001 | KPI Business Glossary | 1.0 | Planned |
 
 ## 1. Business Requirement Document
 
-Defines the business objectives, stakeholders,
-project scope, business requirements and acceptance
-criteria.
+Defines business objectives, stakeholder responsibilities,
+project scope, business requirements and acceptance criteria.
 
 - [BRD - PDF](Commerce360_BRD_v1.0.pdf)
 - [BRD - Editable Word Document](Commerce360_BRD_v1.0.docx)
@@ -31,18 +30,29 @@ criteria.
 
 Defines KPI business rules, transaction eligibility,
 dynamic reporting periods, growth indicators,
-dashboard interactions and functional acceptance
-criteria.
+dashboard interactions and functional acceptance criteria.
 
 - [FRD - PDF](Commerce360_FRD_v1.1.pdf)
 - [FRD - Editable Word Document](Commerce360_FRD_v1.1.docx)
+
+## 3. Technical Requirement Document
+
+Defines the technical solution architecture, Tableau
+multi-fact data modelling, relationship cardinality,
+session conversion model, calculation framework,
+Figma integration, planned SQL Server architecture,
+data quality requirements and deployment controls.
+
+- [TRD - PDF](Commerce360_TRD_v1.1.pdf)
+- [TRD - Editable Word Document](Commerce360_TRD_v1.1.docx)
 
 ## Approval Register
 
 | Document | Approver | Status |
 |---|---|---|
 | BRD v1.0 | Pradeep Kumar - Project Owner | Approved - Simulated |
-| FRD v1.1 | Pradeep Kumar - Project Owner | Pending |
+| FRD v1.1 | Pradeep Kumar - Project Owner | Approved - Simulated |
+| TRD v1.1 | Pradeep Kumar - Project Owner | Pending |
 
 ## Document Governance
 
@@ -53,8 +63,11 @@ review and approval.
 Stakeholder roles and approval processes are simulated
 as part of an independent enterprise BI portfolio project.
 
-Formal KPI validation, SQL reconciliation and UAT
-remain pending.
+Approval of requirements does not constitute successful
+technical validation or production certification.
+
+Independent SQL reconciliation, formal UAT and performance
+benchmarking remain pending.
 
 ## Document Owner
 
